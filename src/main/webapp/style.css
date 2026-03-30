@@ -1,0 +1,75 @@
+/* ===== Body Background ===== */
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* ===== Center Box Card ===== */
+.box{
+    width: 420px;
+    margin: 80px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* ===== Headings ===== */
+h2{
+    margin-bottom: 20px;
+}
+
+/* ===== Input Fields ===== */
+input, select{
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ===== Buttons ===== */
+button{
+    width: 95%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: #5563d6;
+}
+
+/* ===== Links ===== */
+a{
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #667eea;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #000;
+}
+
+/* ===== Table Styling ===== */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td{
+    padding: 8px;
+    border: 1px solid #ccc;
+}
